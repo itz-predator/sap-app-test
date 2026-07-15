@@ -1,0 +1,32 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Jul 15 2026 16:16:34 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "OData URL",
+    "metadataFilename": "",
+    "serviceUrl": "https://services.odata.org/v4/northwind/northwind.svc",
+    "appName": "cust_data",
+    "appTitle": "Test App -Northwind ODATA",
+    "appDescription": "A Test App",
+    "appNamespace": "rs",
+    "ui5Theme": "sap_horizon_dark",
+    "ui5Version": "1.150.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.28.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Categories"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "Products"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
